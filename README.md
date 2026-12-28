@@ -51,6 +51,12 @@ Firefox-Installationsordner (UAC-Dialog bestätigen), danach Firefox neu
 starten. `uninstall.ps1` baut es wieder aus, `list-exceptions.py` zeigt die
 gesetzten Ausnahmen.
 
+## Lizenz
+
+GNU General Public License v3.0 — siehe [`LICENSE`](LICENSE).
+Wer das Werkzeug weiterreicht oder verändert, muss den Quelltext offenlegen
+und ebenfalls unter der GPL v3 stellen.
+
 ## Sicherheitshinweis
 
 Der Autoconfig-Code läuft mit vollen Browser-Rechten, ist nicht in
