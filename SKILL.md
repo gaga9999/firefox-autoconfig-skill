@@ -8,7 +8,8 @@ description: Change Firefox itself (toolbar button, menu entry, startup behaviou
 Referenzimplementierung: `reference/` in diesem Repo — ein fertiger
 Toolbar-Button, der die Domain des aktuellen Tabs in die Ausnahmen von
 „Cookies und Website-Daten beim Schließen von Firefox löschen“ setzt.
-Live-Kopie des Nutzers: `D:\Coding\Claude\firefox-persist-exceptions`.
+Entstanden als Werkzeug für eine konkrete Installation; hier liegt die
+verallgemeinerte Fassung.
 
 ## Wann dieser Weg
 
